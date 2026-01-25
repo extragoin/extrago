@@ -1,0 +1,410 @@
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      /* color: #3e3b3b; */
+      font-family: serif;
+      
+    }
+
+  
+html {
+  scroll-behavior: smooth; /* 👈 This enables smooth scrolling */
+} 
+
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #fff6e5;
+     
+    }
+#service{
+  margin-top: 5%;
+  margin-bottom: 5%;
+}
+    /* header start here */
+
+    /* Navbar Styles */
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 30px;
+      /* background-color: white; */
+      position: relative;
+       color: whitesmoke;
+    }
+
+    .logo {
+      font-size: 40px;
+      font-weight: bold;
+      padding-left: 8%;
+    }
+
+    .highlight {
+      color: orange;
+    }
+
+    .nav-links {
+      display: flex;
+      list-style: none;
+      gap: 20px;
+      align-items: center;
+    }
+    .nav-links li{
+      padding: 20px 40px;
+    }
+
+    .nav-links li a {
+      text-decoration: none;
+      /* color: #333; */
+      font-weight: 500;
+      font-size: 22px;
+      font-weight: bold;
+       color: whitesmoke;
+    }
+
+    .nav-links li a:hover {
+      color: orange;
+    }
+
+    .signup-btn {
+      padding: 5px 15px;
+      border: 1px solid #333;
+      background: transparent;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+
+    .lang {
+      cursor: pointer;
+    }
+
+    .menu-icon {
+      display: none;
+      font-size: 26px;
+      cursor: pointer;
+    }
+
+/* navbar end here */
+
+#home{
+  /* background-image: url(./turism1.jpg); */
+   /* background-image: url(./turism1.jpg); */
+    /* background-image: url(./ChatGPT\ Image\ May\ 22\,\ 2025\,\ 01_25_30\ PM.png); */
+ /* background-image: url(./front-view-young-woman-holding-globe-preparing-vacation-blue-desk-plane-female-vacation-journey-voyage-sea_140725-92634.avif); */
+ background-image: url(./places-of-interest-1714050979_4abaf0adf688ab174185.webp);
+ 
+ background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+
+/* header 1 start */
+
+  #headertext1{
+    font-size: 6vw;
+    font-weight: bold;
+    color: whitesmoke;
+    line-height: 1;
+  }
+
+  #header1{
+    padding-top: 10%;
+    padding-left:8%;
+    padding-bottom: 4%;
+     color: whitesmoke;
+  }
+
+  /* header 1 end */
+
+
+ /* header end here */
+
+ /* main1 start here */
+
+ #mainstart{
+    padding-top: 10%;
+    padding-bottom: 10%;
+ }
+/* 
+ #main1img1{
+  height: 10vh;
+  text-align: center;
+  width: 40px;
+  border: 1px solid gainsboro;
+  border-radius: 50%;
+  
+ } */
+  #icon1{
+     width: 40px;
+     height: 15vh;
+     font-size: 5vw;
+  margin: 0 auto;
+  background-color: none;
+  }
+  /* #icon1:hover{
+    background-color: green;
+  } */
+
+  
+  #card1{
+    border: none;
+   border-top: none;
+   border-left: 1px solid gainsboro ;
+   border-right:  1px solid gainsboro;
+   border-bottom: 1px solid gainsboro;
+   border-radius: 20px;
+  }
+  #card1:hover{
+     /* background-color: green;
+     color: whitesmoke; */
+  }
+
+ /* main1 end here */
+
+ /* main2 start header */
+
+ #main2{
+  padding-top: 5%;
+  padding-bottom: 5%;
+ }
+
+ #card2{
+  border-radius: 20px;
+  height: 75vh;
+ }
+
+ #card2 img{
+ 
+  border-top-left-radius: 20px;
+  border-top-right-radius:20px ;
+ }
+ /* main 2 end here */
+
+/* main 3 start here */
+
+#iconlocation{
+  border: 1px solid orangered;
+  padding: 20px 25px;
+  border-radius: 15px;
+  color: whitesmoke;
+  background-color: orangered;
+ 
+}
+
+
+
+#iconlocation1{
+  border: 1px solid rgb(104, 14, 14);
+  padding: 20px 25px;
+  border-radius: 15px;
+  color: whitesmoke;
+  background-color: rgb(104, 8, 8);
+ 
+}
+
+
+#iconlocation2{
+  border: 1px solid rgb(9, 53, 10);
+  padding: 20px 25px;
+  border-radius: 15px;
+  color: whitesmoke;
+  background-color:  rgb(9, 53, 10);
+ 
+}
+
+#cardplan{
+  width: 350px;
+ padding: 25px;
+ border-radius: 20px;
+ margin-left: 10%;
+ 
+}
+
+#cardplan img{
+  border-radius: 20px;
+}
+
+#planicon{
+  font-size: 25px;
+  padding-right: 10px;
+}
+#planicon1{
+    font-size: 25px;
+    color: red;
+    float: right;
+}
+
+
+
+#indestination{
+  line-height: 1.1;
+   font-size: 18px;
+}
+
+/* main 3 end here */
+
+
+/* main 3 :start */
+
+#cardguid{
+  padding: 20px;
+  border-radius: 25px;
+}
+
+#cardguid img{
+  border-radius: 25px;
+}
+/* main 3 end */
+
+
+/* main 4 start here  */
+
+
+
+#main5{
+  margin-top: 10%;
+  margin-bottom: 10%;
+}
+#bookcard{
+  border-radius: 20px;
+   margin-top: 25%;
+   margin-left: 8%;
+    height: 60vh;
+    width: 400px;
+}
+
+
+#bookcard img{
+  height: 60vh;
+  
+  width: 400px;
+  border-radius: 20px;
+}
+/* main 4 end here */
+
+/* main 5 start here */
+
+#main5{
+  margin-top: 10%;
+  margin-bottom: 10%;
+}
+/* 
+.card #peopleimg{
+  text-align: center;
+  align-items: center;
+} */
+
+#peopleimg{
+  border-radius: 80%;
+  height: 10vh;
+  width: 60px;
+  margin: 0 auto;
+}
+
+#people:hover {
+
+  background-color: green;
+  color: whitesmoke;
+}
+/* .card-body:hover{
+  color: whitesmoke;
+} */
+
+
+/* main 5 end here */
+
+    /* Footer Styles */
+    .footer {
+      background-color: #fff6e5;
+      padding: 30px 20px;
+      text-align: center;
+      border-top: 1px solid #ddd;
+    }
+
+    .footer-container {
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    .footer-logo {
+      font-size: 22px;
+      font-weight: bold;
+      margin-bottom: 15px;
+    }
+
+    .footer-links {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+      margin-bottom: 15px;
+    }
+
+    .footer-links a {
+      text-decoration: none;
+      color: #333;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    .footer-links a:hover {
+      color: orange;
+    }
+
+    .footer-copy {
+      color: #555;
+      font-size: 14px;
+    }
+
+    /* effact */
+
+     .card {
+      /* width: 300px;
+      height: 200px; */
+      /* overflow: hidden;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2); */
+      cursor: pointer;
+      height: 30vh;
+    }
+
+    .card img {
+      /* width: 100%;
+      height: 100%; */
+      height: 40vh;
+      object-fit: cover;
+      transition: transform 0.4s ease;
+    }
+
+    .card:hover img {
+      transform: scale(1.2);
+      cursor: pointer;
+    }
+
+    /* effact */
+
+    /* Responsive */
+    @media screen and (max-width: 768px) {
+      .menu-icon {
+        display: block;
+      }
+
+      .nav-links {
+        flex-direction: column;
+        position: absolute;
+        top: 60px;
+        right: 30px;
+        background: #fff6e5;
+        padding: 15px;
+        border: 1px solid #ccc;
+        display: none;
+        width: 200px;
+      }
+
+      .nav-links.active {
+        display: flex;
+      }
+    }
+ 

@@ -1,0 +1,124 @@
+[14-Apr-2025 17:39:38 Asia/Kolkata] PHP Fatal error:  Uncaught ArgumentCountError: mysqli_stmt::fetch() expects exactly 0 arguments, 1 given in /home1/extra8z5/public_html/editor1/index.php:30
+Stack trace:
+#0 /home1/extra8z5/public_html/editor1/index.php(30): mysqli_stmt->fetch(2)
+#1 {main}
+  thrown in /home1/extra8z5/public_html/editor1/index.php on line 30
+[14-Apr-2025 17:40:28 Asia/Kolkata] PHP Fatal error:  Uncaught ArgumentCountError: mysqli_stmt::fetch() expects exactly 0 arguments, 1 given in /home1/extra8z5/public_html/editor1/index.php:30
+Stack trace:
+#0 /home1/extra8z5/public_html/editor1/index.php(30): mysqli_stmt->fetch(2)
+#1 {main}
+  thrown in /home1/extra8z5/public_html/editor1/index.php on line 30
+[14-Apr-2025 17:41:54 Asia/Kolkata] PHP Fatal error:  Uncaught ArgumentCountError: mysqli_stmt::fetch() expects exactly 0 arguments, 1 given in /home1/extra8z5/public_html/editor1/index.php:33
+Stack trace:
+#0 /home1/extra8z5/public_html/editor1/index.php(33): mysqli_stmt->fetch(2)
+#1 {main}
+  thrown in /home1/extra8z5/public_html/editor1/index.php on line 33
+[14-Apr-2025 17:44:02 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to undefined method mysqli_stmt::rowCount() in /home1/extra8z5/public_html/editor1/index.php:35
+Stack trace:
+#0 {main}
+  thrown in /home1/extra8z5/public_html/editor1/index.php on line 35
+[14-Apr-2025 17:48:35 Asia/Kolkata] PHP Fatal error:  Uncaught ArgumentCountError: mysqli_stmt::fetch() expects exactly 0 arguments, 1 given in /home1/extra8z5/public_html/editor1/load.php:47
+Stack trace:
+#0 /home1/extra8z5/public_html/editor1/load.php(47): mysqli_stmt->fetch(2)
+#1 {main}
+  thrown in /home1/extra8z5/public_html/editor1/load.php on line 47
+[14-Apr-2025 17:49:35 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to undefined method mysqli_stmt::rowCount() in /home1/extra8z5/public_html/editor1/save.php:47
+Stack trace:
+#0 {main}
+  thrown in /home1/extra8z5/public_html/editor1/save.php on line 47
+[14-Apr-2025 17:50:35 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to undefined method mysqli_stmt::rowCount() in /home1/extra8z5/public_html/editor1/save.php:47
+Stack trace:
+#0 {main}
+  thrown in /home1/extra8z5/public_html/editor1/save.php on line 47
+[14-Apr-2025 17:51:35 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to undefined method mysqli_stmt::rowCount() in /home1/extra8z5/public_html/editor1/save.php:47
+Stack trace:
+#0 {main}
+  thrown in /home1/extra8z5/public_html/editor1/save.php on line 47
+[14-Apr-2025 17:52:52 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to undefined method mysqli_stmt::rowCount() in /home1/extra8z5/public_html/editor1/save.php:47
+Stack trace:
+#0 {main}
+  thrown in /home1/extra8z5/public_html/editor1/save.php on line 47
+[14-Apr-2025 18:09:28 Asia/Kolkata] PHP Warning:  Undefined variable $htm in /home1/extra8z5/public_html/editor1/load.php on line 100
+[14-Apr-2025 21:14:08 Asia/Kolkata] PHP Warning:  Undefined array key "uhash" in /home1/extra8z5/public_html/editor1/save.php on line 17
+[15-Apr-2025 14:42:31 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'username'@'localhost' (using password: YES) in /home1/extra8z5/public_html/editor1/assets.php:2
+Stack trace:
+#0 /home1/extra8z5/public_html/editor1/assets.php(2): mysqli->__construct('localhost', 'username', Object(SensitiveParameterValue), 'your_db')
+#1 {main}
+  thrown in /home1/extra8z5/public_html/editor1/assets.php on line 2
+[15-Apr-2025 14:48:29 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'username'@'localhost' (using password: YES) in /home1/extra8z5/public_html/editor1/assets.php:2
+Stack trace:
+#0 /home1/extra8z5/public_html/editor1/assets.php(2): mysqli->__construct('localhost', 'username', Object(SensitiveParameterValue), 'your_db')
+#1 {main}
+  thrown in /home1/extra8z5/public_html/editor1/assets.php on line 2
+[15-Apr-2025 14:48:38 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'username'@'localhost' (using password: YES) in /home1/extra8z5/public_html/editor1/assets.php:2
+Stack trace:
+#0 /home1/extra8z5/public_html/editor1/assets.php(2): mysqli->__construct('localhost', 'username', Object(SensitiveParameterValue), 'your_db')
+#1 {main}
+  thrown in /home1/extra8z5/public_html/editor1/assets.php on line 2
+[15-Apr-2025 14:56:54 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'username'@'localhost' (using password: YES) in /home1/extra8z5/public_html/editor1/assets.php:2
+Stack trace:
+#0 /home1/extra8z5/public_html/editor1/assets.php(2): mysqli->__construct('localhost', 'username', Object(SensitiveParameterValue), 'your_db')
+#1 {main}
+  thrown in /home1/extra8z5/public_html/editor1/assets.php on line 2
+[15-Apr-2025 15:00:23 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'username'@'localhost' (using password: YES) in /home1/extra8z5/public_html/editor1/assets.php:2
+Stack trace:
+#0 /home1/extra8z5/public_html/editor1/assets.php(2): mysqli->__construct('localhost', 'username', Object(SensitiveParameterValue), 'your_db')
+#1 {main}
+  thrown in /home1/extra8z5/public_html/editor1/assets.php on line 2
+[15-Apr-2025 15:01:11 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'username'@'localhost' (using password: YES) in /home1/extra8z5/public_html/editor1/assets.php:2
+Stack trace:
+#0 /home1/extra8z5/public_html/editor1/assets.php(2): mysqli->__construct('localhost', 'username', Object(SensitiveParameterValue), 'your_db')
+#1 {main}
+  thrown in /home1/extra8z5/public_html/editor1/assets.php on line 2
+[15-Apr-2025 15:01:53 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'username'@'localhost' (using password: YES) in /home1/extra8z5/public_html/editor1/assets.php:2
+Stack trace:
+#0 /home1/extra8z5/public_html/editor1/assets.php(2): mysqli->__construct('localhost', 'username', Object(SensitiveParameterValue), 'your_db')
+#1 {main}
+  thrown in /home1/extra8z5/public_html/editor1/assets.php on line 2
+[15-Apr-2025 15:02:01 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'username'@'localhost' (using password: YES) in /home1/extra8z5/public_html/editor1/assets.php:2
+Stack trace:
+#0 /home1/extra8z5/public_html/editor1/assets.php(2): mysqli->__construct('localhost', 'username', Object(SensitiveParameterValue), 'your_db')
+#1 {main}
+  thrown in /home1/extra8z5/public_html/editor1/assets.php on line 2
+[16-Apr-2025 04:10:39 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'username'@'localhost' (using password: YES) in /home1/extra8z5/public_html/editor1/assets.php:2
+Stack trace:
+#0 /home1/extra8z5/public_html/editor1/assets.php(2): mysqli->__construct('localhost', 'username', Object(SensitiveParameterValue), 'your_db')
+#1 {main}
+  thrown in /home1/extra8z5/public_html/editor1/assets.php on line 2
+[16-Apr-2025 04:11:32 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'username'@'localhost' (using password: YES) in /home1/extra8z5/public_html/editor1/assets.php:2
+Stack trace:
+#0 /home1/extra8z5/public_html/editor1/assets.php(2): mysqli->__construct('localhost', 'username', Object(SensitiveParameterValue), 'your_db')
+#1 {main}
+  thrown in /home1/extra8z5/public_html/editor1/assets.php on line 2
+[16-Apr-2025 04:23:53 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'username'@'localhost' (using password: YES) in /home1/extra8z5/public_html/editor1/assets.php:2
+Stack trace:
+#0 /home1/extra8z5/public_html/editor1/assets.php(2): mysqli->__construct('localhost', 'username', Object(SensitiveParameterValue), 'your_db')
+#1 {main}
+  thrown in /home1/extra8z5/public_html/editor1/assets.php on line 2
+[16-Apr-2025 05:13:11 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'username'@'localhost' (using password: YES) in /home1/extra8z5/public_html/editor1/assets.php:2
+Stack trace:
+#0 /home1/extra8z5/public_html/editor1/assets.php(2): mysqli->__construct('localhost', 'username', Object(SensitiveParameterValue), 'your_db')
+#1 {main}
+  thrown in /home1/extra8z5/public_html/editor1/assets.php on line 2
+[16-Apr-2025 05:13:57 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'username'@'localhost' (using password: YES) in /home1/extra8z5/public_html/editor1/assets.php:2
+Stack trace:
+#0 /home1/extra8z5/public_html/editor1/assets.php(2): mysqli->__construct('localhost', 'username', Object(SensitiveParameterValue), 'your_db')
+#1 {main}
+  thrown in /home1/extra8z5/public_html/editor1/assets.php on line 2
+[16-Apr-2025 11:23:36 Asia/Kolkata] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home1/extra8z5/public_html/editor1/index.php on line 99
+[16-Apr-2025 11:33:24 Asia/Kolkata] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home1/extra8z5/public_html/editor1/index.php on line 99
+[16-Apr-2025 11:39:27 Asia/Kolkata] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home1/extra8z5/public_html/editor1/index.php on line 99
+[16-Apr-2025 11:41:01 Asia/Kolkata] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home1/extra8z5/public_html/editor1/index.php on line 99
+[16-Apr-2025 11:45:31 Asia/Kolkata] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home1/extra8z5/public_html/editor1/index.php on line 99
+[16-Apr-2025 11:46:07 Asia/Kolkata] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home1/extra8z5/public_html/editor1/index.php on line 99
+[17-Apr-2025 10:39:43 Asia/Kolkata] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in /home1/extra8z5/public_html/editor1/assets.php:81
+Stack trace:
+#0 /home1/extra8z5/public_html/editor1/assets.php(81): mysqli_stmt->bind_param('iii', 5)
+#1 {main}
+  thrown in /home1/extra8z5/public_html/editor1/assets.php on line 81
+[17-May-2025 04:35:38 UTC] PHP Parse error:  syntax error, unexpected token "=" in /home1/extra8z5/public_html/editor1/load.php on line 120
+[17-May-2025 04:46:01 UTC] PHP Parse error:  syntax error, unexpected token "=" in /home1/extra8z5/public_html/editor1/load.php on line 120
+[17-May-2025 04:46:19 UTC] PHP Parse error:  syntax error, unexpected token "=" in /home1/extra8z5/public_html/editor1/load.php on line 120
+[17-May-2025 04:46:23 UTC] PHP Parse error:  syntax error, unexpected token "=" in /home1/extra8z5/public_html/editor1/load.php on line 120
+[17-May-2025 04:46:23 UTC] PHP Parse error:  syntax error, unexpected token "=" in /home1/extra8z5/public_html/editor1/load.php on line 120
+[17-May-2025 04:46:44 UTC] PHP Parse error:  syntax error, unexpected token "=" in /home1/extra8z5/public_html/editor1/load.php on line 120

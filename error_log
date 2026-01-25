@@ -1,0 +1,10 @@
+[23-Jan-2026 11:51:41 Asia/Kolkata] PHP Warning:  Undefined array key "uid" in /home1/extra8z5/public_html/logout.php on line 12
+[23-Jan-2026 11:51:41 Asia/Kolkata] PHP Warning:  Undefined array key "uid" in /home1/extra8z5/public_html/logout.php on line 27
+[23-Jan-2026 12:09:46 Asia/Kolkata] PHP Warning:  Undefined array key "uid" in /home1/extra8z5/public_html/logout.php on line 12
+[23-Jan-2026 12:09:46 Asia/Kolkata] PHP Warning:  Undefined array key "uid" in /home1/extra8z5/public_html/logout.php on line 27
+[23-Jan-2026 16:10:29 Asia/Kolkata] PHP Warning:  Undefined array key "uid" in /home1/extra8z5/public_html/logout.php on line 12
+[23-Jan-2026 16:10:29 Asia/Kolkata] PHP Warning:  Undefined array key "uid" in /home1/extra8z5/public_html/logout.php on line 27
+[23-Jan-2026 16:21:58 Asia/Kolkata] PHP Warning:  Undefined array key "uid" in /home1/extra8z5/public_html/logout.php on line 12
+[23-Jan-2026 16:21:58 Asia/Kolkata] PHP Warning:  Undefined array key "uid" in /home1/extra8z5/public_html/logout.php on line 27
+[24-Jan-2026 02:11:57 Asia/Kolkata] PHP Warning:  include_once(books/index.php): Failed to open stream: No such file or directory in /home1/extra8z5/public_html/index.php on line 54
+[24-Jan-2026 02:11:57 Asia/Kolkata] PHP Warning:  include_once(): Failed opening 'books/index.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/extra8z5/public_html/index.php on line 54

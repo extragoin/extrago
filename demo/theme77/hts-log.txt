@@ -1,0 +1,22 @@
+HTTrack3.49-2+htsswf+htsjava launched on Tue, 15 Apr 2025 17:12:43 at https://themewagon.github.io/rettro/ +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar
+(winhttrack -qwC2%Ps2u1%s%uN0%I0p3DaK0H0%kf2A25000%f#f -F "Mozilla/4.5 (compatible; HTTrack 3.0x; Windows 98)" -%F "<!-- Mirrored from %s%s by HTTrack Website Copier/3.x [XR&CO'2014], %s -->" -%l "en, *" https://themewagon.github.io/rettro/ -O1 "C:\My Web Sites\photography8" +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+17:13:20	Error: 	"Not Found" (404) at link https://themewagon.github.io/rettro/site.webmanifest (from https://themewagon.github.io/rettro/)
+17:13:58	Error: 	"Not Found" (404) at link https://themewagon.github.io/rettro/assets/css/owl.video.play.png (from https://themewagon.github.io/rettro/assets/css/owl.carousel.min.css)
+17:14:00	Error: 	"Not Found" (404) at link https://themewagon.github.io/rettro/assets/img/slider/slider-img-1.jpg (from https://themewagon.github.io/rettro/assets/css/style.css)
+17:14:00	Error: 	"Not Found" (404) at link https://themewagon.github.io/rettro/assets/img/background-img/bg-img-2.jpg (from https://themewagon.github.io/rettro/assets/css/style.css)
+17:14:00	Error: 	"Not Found" (404) at link https://themewagon.github.io/rettro/assets/img/background-img/bg-img-3.jpg (from https://themewagon.github.io/rettro/assets/css/style.css)
+17:14:00	Warning: 	Retry after error -4 (Incorrect length (818015 Bytes, 1133804 expected)) at link https://themewagon.github.io/rettro/assets/img/hero/h2_hero.png (from https://themewagon.github.io/rettro/assets/css/style.css)
+17:14:00	Error: 	"Not Found" (404) at link https://themewagon.github.io/rettro/assets/img/gallery/section_bg03.jpg (from https://themewagon.github.io/rettro/assets/css/style.css)
+17:14:00	Error: 	"Not Found" (404) at link https://themewagon.github.io/rettro/assets/img/banner/bradcam.png (from https://themewagon.github.io/rettro/assets/css/style.css)
+17:14:00	Error: 	"Not Found" (404) at link https://themewagon.github.io/rettro/assets/img/banner/bradcam2.png (from https://themewagon.github.io/rettro/assets/css/style.css)
+17:14:00	Error: 	"Not Found" (404) at link https://themewagon.github.io/rettro/assets/img/banner/bradcam3.png (from https://themewagon.github.io/rettro/assets/css/style.css)
+17:14:00	Error: 	"Not Found" (404) at link https://themewagon.github.io/rettro/"https://maps.gstatic.com/mapfiles/openhand_8_8.cur" (from https://themewagon.github.io/rettro/contact.html)
+
+HTTrack Website Copier/3.49-2 mirror complete in 1 minutes 17 seconds : 169 links scanned, 157 files written (20823612 bytes overall) [17765443 bytes received at 230720 bytes/sec], 5046272 bytes transferred using HTTP compression in 89 files, ratio 35%, 28.1 requests per connection
+(10 errors, 1 warnings, 0 messages)
